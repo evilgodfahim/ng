@@ -9,17 +9,33 @@
             <link>https://www.nationalgeographic.com</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 29 Nov 2026 21:06:44 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 30 Nov 2026 14:49:19 GMT</lastBuildDate>
         <atom:link href="https://www.nationalgeographic.com/feed" rel="self" type="application/rss+xml"/>
-        <pubDate>Sun, 29 Nov 2026 21:06:44 GMT</pubDate>
+        <pubDate>Mon, 30 Nov 2026 14:49:19 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
-            <title><![CDATA[Join a Winter Carnival of Monsters in the Swiss Alps]]></title>
-            <description><![CDATA[<img src="https://i.natgeofe.com/n/8a1471c6-c2a9-4f5f-813f-ece13627491c/winterexperiences_NatGeoTraveller_Switzerland_Tschagatta-141_HR_HR_16x9.jpg" alt="Join a Winter Carnival of Monsters in the Swiss Alps" style="max-width:100%;"/>]]></description>
-            <link>https://www.nationalgeographic.com/travel/article/join-lotschental-a-winter-carnival-of-monsters-in-the-swiss-alps-tschaggatta-masks</link>
-            <guid isPermaLink="true">https://www.nationalgeographic.com/travel/article/join-lotschental-a-winter-carnival-of-monsters-in-the-swiss-alps-tschaggatta-masks</guid>
-            <pubDate>Sun, 29 Nov 2026 21:06:44 GMT</pubDate>
-            <enclosure url="https://i.natgeofe.com/n/8a1471c6-c2a9-4f5f-813f-ece13627491c/winterexperiences_NatGeoTraveller_Switzerland_Tschagatta-141_HR_HR_16x9.jpg" length="0" type="image/jpeg"/>
+            <title><![CDATA[9 of the Best Affordable Ski Hotels in the Alps]]></title>
+            <description><![CDATA[<img src="https://i.natgeofe.com/n/048b7943-6954-49fc-a41b-76a8f9e8dab5/20200301_Seebichl_Winter_6_16x9.jpg" alt="9 of the Best Affordable Ski Hotels in the Alps" style="max-width:100%;"/>]]></description>
+            <link>https://www.nationalgeographic.com/travel/article/best-affordable-ski-hotels-in-the-alps</link>
+            <guid isPermaLink="true">https://www.nationalgeographic.com/travel/article/best-affordable-ski-hotels-in-the-alps</guid>
+            <pubDate>Mon, 30 Nov 2026 14:49:19 GMT</pubDate>
+            <enclosure url="https://i.natgeofe.com/n/048b7943-6954-49fc-a41b-76a8f9e8dab5/20200301_Seebichl_Winter_6_16x9.jpg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[A Surprisingly Simple Way to Relieve Burnout]]></title>
+            <description><![CDATA[<img src="https://i.natgeofe.com/n/ee6c60de-4c17-4e45-9067-f5b96d2a7352/MM10692_20261116_1136_16x9.jpg" alt="A Surprisingly Simple Way to Relieve Burnout" style="max-width:100%;"/>]]></description>
+            <link>https://www.nationalgeographic.com/health/article/stress-burnout-research-creativity-health</link>
+            <guid isPermaLink="true">https://www.nationalgeographic.com/health/article/stress-burnout-research-creativity-health</guid>
+            <pubDate>Mon, 30 Nov 2026 14:49:19 GMT</pubDate>
+            <enclosure url="https://i.natgeofe.com/n/ee6c60de-4c17-4e45-9067-f5b96d2a7352/MM10692_20261116_1136_16x9.jpg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[The Mystery of the Falling Limbs]]></title>
+            <description><![CDATA[<img src="https://i.natgeofe.com/n/acbb4fcc-62b8-4ca1-b3cb-84a24cb4530b/2scan_11_16_2026_16x9.jpg" alt="The Mystery of the Falling Limbs" style="max-width:100%;"/>]]></description>
+            <link>https://www.nationalgeographic.com/environment/article/tree-branch-falling-mystery</link>
+            <guid isPermaLink="true">https://www.nationalgeographic.com/environment/article/tree-branch-falling-mystery</guid>
+            <pubDate>Mon, 30 Nov 2026 14:49:19 GMT</pubDate>
+            <enclosure url="https://i.natgeofe.com/n/acbb4fcc-62b8-4ca1-b3cb-84a24cb4530b/2scan_11_16_2026_16x9.jpg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
