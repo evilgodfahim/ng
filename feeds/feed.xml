@@ -9,17 +9,33 @@
             <link>https://www.nationalgeographic.com</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 13 Dec 2026 18:45:15 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 15 Dec 2026 06:00:08 GMT</lastBuildDate>
         <atom:link href="https://www.nationalgeographic.com/feed" rel="self" type="application/rss+xml"/>
-        <pubDate>Sun, 13 Dec 2026 18:45:15 GMT</pubDate>
+        <pubDate>Tue, 15 Dec 2026 06:00:08 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
-            <title><![CDATA[Want to Go Off Grid in Southeast Asia? Take One of These Cruises]]></title>
-            <description><![CDATA[<img src="https://i.natgeofe.com/n/93ba3ad8-e007-4447-841f-f65873bdf9df/seasiaislandview_16x9.jpg" alt="Want to Go Off Grid in Southeast Asia? Take One of These Cruises" style="max-width:100%;"/>]]></description>
-            <link>https://www.nationalgeographic.com/travel/article/best-cruises-in-southeast-asia-to-go-off-grid</link>
-            <guid isPermaLink="true">https://www.nationalgeographic.com/travel/article/best-cruises-in-southeast-asia-to-go-off-grid</guid>
-            <pubDate>Sun, 13 Dec 2026 18:45:15 GMT</pubDate>
-            <enclosure url="https://i.natgeofe.com/n/93ba3ad8-e007-4447-841f-f65873bdf9df/seasiaislandview_16x9.jpg" length="0" type="image/jpeg"/>
+            <title><![CDATA[Who Framed This Former First Lady in a 19th-Century Scandal?]]></title>
+            <description><![CDATA[<img src="https://i.natgeofe.com/n/f137f058-c899-4e0c-abd5-ef7c653528e9/Julia_Gardiner_Tyler_16x9.jpg" alt="Who Framed This Former First Lady in a 19th-Century Scandal?" style="max-width:100%;"/>]]></description>
+            <link>https://www.nationalgeographic.com/history/article/julia-gardiner-tyler-first-lady-lithograph-scandal</link>
+            <guid isPermaLink="true">https://www.nationalgeographic.com/history/article/julia-gardiner-tyler-first-lady-lithograph-scandal</guid>
+            <pubDate>Tue, 15 Dec 2026 06:00:08 GMT</pubDate>
+            <enclosure url="https://i.natgeofe.com/n/f137f058-c899-4e0c-abd5-ef7c653528e9/Julia_Gardiner_Tyler_16x9.jpg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[6 Lesser-Known Marathons Worth Traveling For]]></title>
+            <description><![CDATA[<img src="https://i.natgeofe.com/n/e60818de-f244-4163-b793-bbf4d285e2c3/webedit-2R1M13J_16x9.jpg" alt="6 Lesser-Known Marathons Worth Traveling For" style="max-width:100%;"/>]]></description>
+            <link>https://www.nationalgeographic.com/travel/article/lesser-known-marathons-worth-traveling-for</link>
+            <guid isPermaLink="true">https://www.nationalgeographic.com/travel/article/lesser-known-marathons-worth-traveling-for</guid>
+            <pubDate>Tue, 15 Dec 2026 06:00:08 GMT</pubDate>
+            <enclosure url="https://i.natgeofe.com/n/e60818de-f244-4163-b793-bbf4d285e2c3/webedit-2R1M13J_16x9.jpg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Waking Up More Than Once at Night? Here’s How It Affects Your Health.]]></title>
+            <description><![CDATA[<img src="https://i.natgeofe.com/n/8ddab0e6-4435-474d-b67d-77c896e8438c/3GettyImages-2261263227copy_16x9.jpg" alt="Waking Up More Than Once at Night? Here’s How It Affects Your Health." style="max-width:100%;"/>]]></description>
+            <link>https://www.nationalgeographic.com/health/article/sleep-nighttime-waking-health-effects</link>
+            <guid isPermaLink="true">https://www.nationalgeographic.com/health/article/sleep-nighttime-waking-health-effects</guid>
+            <pubDate>Tue, 15 Dec 2026 06:00:08 GMT</pubDate>
+            <enclosure url="https://i.natgeofe.com/n/8ddab0e6-4435-474d-b67d-77c896e8438c/3GettyImages-2261263227copy_16x9.jpg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
