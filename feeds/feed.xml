@@ -9,17 +9,33 @@
             <link>https://www.nationalgeographic.com</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 17 Dec 2026 09:10:19 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 16:13:23 GMT</lastBuildDate>
         <atom:link href="https://www.nationalgeographic.com/feed" rel="self" type="application/rss+xml"/>
-        <pubDate>Thu, 17 Dec 2026 09:10:19 GMT</pubDate>
+        <pubDate>Thu, 17 Dec 2026 16:13:23 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
-            <title><![CDATA[From Sound Tourism to Analog Breaks—These Are the Travel Trends for 2027]]></title>
-            <description><![CDATA[<img src="https://i.natgeofe.com/n/3cc4bc16-c8c0-454d-9f9c-bec5332cf717/TE_traveltrends_GettyImages-1406349371_ukHR_16x9.jpg" alt="From Sound Tourism to Analog Breaks—These Are the Travel Trends for 2027" style="max-width:100%;"/>]]></description>
-            <link>https://www.nationalgeographic.com/travel/article/biggest-travel-trends-for-2027</link>
-            <guid isPermaLink="true">https://www.nationalgeographic.com/travel/article/biggest-travel-trends-for-2027</guid>
-            <pubDate>Thu, 17 Dec 2026 09:10:19 GMT</pubDate>
-            <enclosure url="https://i.natgeofe.com/n/3cc4bc16-c8c0-454d-9f9c-bec5332cf717/TE_traveltrends_GettyImages-1406349371_ukHR_16x9.jpg" length="0" type="image/jpeg"/>
+            <title><![CDATA[Is there historical proof of the Star of Bethlehem?]]></title>
+            <description><![CDATA[<img src="https://i.natgeofe.com/n/d45a7b9a-34e2-45f4-867e-77f4e5fb9686/BAL_1160736_16x9.jpg" alt="Is there historical proof of the Star of Bethlehem?" style="max-width:100%;"/>]]></description>
+            <link>https://www.nationalgeographic.com/history/article/star-of-bethlehem-gospel-of-matthew-christmas-story-birth-of-jesus</link>
+            <guid isPermaLink="true">https://www.nationalgeographic.com/history/article/star-of-bethlehem-gospel-of-matthew-christmas-story-birth-of-jesus</guid>
+            <pubDate>Thu, 17 Dec 2026 16:13:23 GMT</pubDate>
+            <enclosure url="https://i.natgeofe.com/n/d45a7b9a-34e2-45f4-867e-77f4e5fb9686/BAL_1160736_16x9.jpg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[The Century-Old Photo that Shows Why Houseflies are Disgusting]]></title>
+            <description><![CDATA[<img src="https://i.natgeofe.com/n/04b40525-6d18-459a-b7a0-2e2ec20597e3/MM10662_20260910_022_16x9.jpg" alt="The Century-Old Photo that Shows Why Houseflies are Disgusting" style="max-width:100%;"/>]]></description>
+            <link>https://www.nationalgeographic.com/history/article/gelatin-silver-print-photos-microscope</link>
+            <guid isPermaLink="true">https://www.nationalgeographic.com/history/article/gelatin-silver-print-photos-microscope</guid>
+            <pubDate>Thu, 17 Dec 2026 16:13:23 GMT</pubDate>
+            <enclosure url="https://i.natgeofe.com/n/04b40525-6d18-459a-b7a0-2e2ec20597e3/MM10662_20260910_022_16x9.jpg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[The Biggest Supermoon of 2026 Is Coming Just Before Christmas]]></title>
+            <description><![CDATA[<img src="https://i.natgeofe.com/n/25ebe289-3101-49aa-b70a-988c1af0521a/MM10374_250314_05519_16x9.jpg" alt="The Biggest Supermoon of 2026 Is Coming Just Before Christmas" style="max-width:100%;"/>]]></description>
+            <link>https://www.nationalgeographic.com/science/article/december-2026-supermoon</link>
+            <guid isPermaLink="true">https://www.nationalgeographic.com/science/article/december-2026-supermoon</guid>
+            <pubDate>Thu, 17 Dec 2026 16:13:23 GMT</pubDate>
+            <enclosure url="https://i.natgeofe.com/n/25ebe289-3101-49aa-b70a-988c1af0521a/MM10374_250314_05519_16x9.jpg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
