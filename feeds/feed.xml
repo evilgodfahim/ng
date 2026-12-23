@@ -9,41 +9,17 @@
             <link>https://www.nationalgeographic.com</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 23 Dec 2026 14:36:22 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 20:23:31 GMT</lastBuildDate>
         <atom:link href="https://www.nationalgeographic.com/feed" rel="self" type="application/rss+xml"/>
-        <pubDate>Wed, 23 Dec 2026 14:36:22 GMT</pubDate>
+        <pubDate>Wed, 23 Dec 2026 20:23:31 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
-            <title><![CDATA[Architectural Designer John Pawson on the Joys of Living With Less]]></title>
-            <description><![CDATA[<img src="https://i.natgeofe.com/n/2e9dbef6-5b9a-49e1-9774-fa3a0b7aa0f1/johnpawson-by-gilbertmccarragher_s75lyj_16x9.jpg" alt="Architectural Designer John Pawson on the Joys of Living With Less" style="max-width:100%;"/>]]></description>
-            <link>https://www.nationalgeographic.com/culture/article/john-pawson-architecture-design-minimalism</link>
-            <guid isPermaLink="true">https://www.nationalgeographic.com/culture/article/john-pawson-architecture-design-minimalism</guid>
-            <pubDate>Wed, 23 Dec 2026 14:36:22 GMT</pubDate>
-            <enclosure url="https://i.natgeofe.com/n/2e9dbef6-5b9a-49e1-9774-fa3a0b7aa0f1/johnpawson-by-gilbertmccarragher_s75lyj_16x9.jpg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[The Little-Known Story Behind the Birth of the Virgin Mary]]></title>
-            <description><![CDATA[<img src="https://i.natgeofe.com/n/2a8b88f1-6520-4b53-b62b-6ba118dfe131/immaculate_conception_16x9.jpg" alt="The Little-Known Story Behind the Birth of the Virgin Mary" style="max-width:100%;"/>]]></description>
-            <link>https://www.nationalgeographic.com/history/article/birth-of-virgin-mary</link>
-            <guid isPermaLink="true">https://www.nationalgeographic.com/history/article/birth-of-virgin-mary</guid>
-            <pubDate>Wed, 23 Dec 2026 14:36:22 GMT</pubDate>
-            <enclosure url="https://i.natgeofe.com/n/2a8b88f1-6520-4b53-b62b-6ba118dfe131/immaculate_conception_16x9.jpg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[It's Winter in Vancouver—Here's How the Locals Are Enjoying It]]></title>
-            <description><![CDATA[<img src="https://i.natgeofe.com/n/b3a28679-7772-46f0-82cf-bd79ff4a7670/vancouver_16x9.jpg" alt="It's Winter in Vancouver—Here's How the Locals Are Enjoying It" style="max-width:100%;"/>]]></description>
-            <link>https://www.nationalgeographic.com/travel/article/what-to-do-in-winter-in-vancouver-heres-how-the-locals-are-enjoying-it</link>
-            <guid isPermaLink="true">https://www.nationalgeographic.com/travel/article/what-to-do-in-winter-in-vancouver-heres-how-the-locals-are-enjoying-it</guid>
-            <pubDate>Wed, 23 Dec 2026 14:36:22 GMT</pubDate>
-            <enclosure url="https://i.natgeofe.com/n/b3a28679-7772-46f0-82cf-bd79ff4a7670/vancouver_16x9.jpg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Why You Might Want to Rethink Sleeping With a Noise Machine]]></title>
-            <description><![CDATA[<img src="https://i.natgeofe.com/n/c841b0d2-3f21-4f82-92b7-85753f2d0fdc/PaperJournal_BalaramaHeller_OriginsAndEnds_10_copy_16x9.jpg" alt="Why You Might Want to Rethink Sleeping With a Noise Machine" style="max-width:100%;"/>]]></description>
-            <link>https://www.nationalgeographic.com/health/article/pink-noise-effects-on-sleep</link>
-            <guid isPermaLink="true">https://www.nationalgeographic.com/health/article/pink-noise-effects-on-sleep</guid>
-            <pubDate>Wed, 23 Dec 2026 14:36:22 GMT</pubDate>
-            <enclosure url="https://i.natgeofe.com/n/c841b0d2-3f21-4f82-92b7-85753f2d0fdc/PaperJournal_BalaramaHeller_OriginsAndEnds_10_copy_16x9.jpg" length="0" type="image/jpeg"/>
+            <title><![CDATA[Curiosity Is Now the Longest-Operating Rover on Mars]]></title>
+            <description><![CDATA[<img src="https://i.natgeofe.com/n/382c04ef-f981-444a-90af-97a472ba0d71/1-Figure_A-PIA26728-Curiosity_Captures_Dawn_Breaking_on_Wind-Carved_Cliffs_16x9.jpg" alt="Curiosity Is Now the Longest-Operating Rover on Mars" style="max-width:100%;"/>]]></description>
+            <link>https://www.nationalgeographic.com/science/article/curiosity-longest-operating-rover-mars</link>
+            <guid isPermaLink="true">https://www.nationalgeographic.com/science/article/curiosity-longest-operating-rover-mars</guid>
+            <pubDate>Wed, 23 Dec 2026 20:23:31 GMT</pubDate>
+            <enclosure url="https://i.natgeofe.com/n/382c04ef-f981-444a-90af-97a472ba0d71/1-Figure_A-PIA26728-Curiosity_Captures_Dawn_Breaking_on_Wind-Carved_Cliffs_16x9.jpg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
