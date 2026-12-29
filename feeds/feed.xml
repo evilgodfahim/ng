@@ -9,17 +9,41 @@
             <link>https://www.nationalgeographic.com</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 29 Dec 2026 11:57:04 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 29 Dec 2026 19:38:37 GMT</lastBuildDate>
         <atom:link href="https://www.nationalgeographic.com/feed" rel="self" type="application/rss+xml"/>
-        <pubDate>Tue, 29 Dec 2026 11:57:04 GMT</pubDate>
+        <pubDate>Tue, 29 Dec 2026 19:38:37 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
-            <title><![CDATA[Scotland's Wool Tourism Is Finding a New Audience—Here's How]]></title>
-            <description><![CDATA[<img src="https://i.natgeofe.com/n/d1b33468-9867-42b6-a788-a906e28090a1/Microtrend-wool_16x9.jpg" alt="Scotland's Wool Tourism Is Finding a New Audience—Here's How" style="max-width:100%;"/>]]></description>
-            <link>https://www.nationalgeographic.com/travel/article/scotlands-wool-tourism-is-finding-a-new-audience</link>
-            <guid isPermaLink="true">https://www.nationalgeographic.com/travel/article/scotlands-wool-tourism-is-finding-a-new-audience</guid>
-            <pubDate>Tue, 29 Dec 2026 11:57:04 GMT</pubDate>
-            <enclosure url="https://i.natgeofe.com/n/d1b33468-9867-42b6-a788-a906e28090a1/Microtrend-wool_16x9.jpg" length="0" type="image/jpeg"/>
+            <title><![CDATA[How Our Photographer Got Up Close to Peru’s ‘Billion-Dollar Birds’]]></title>
+            <description><![CDATA[<img src="https://i.natgeofe.com/n/1eb313d3-88de-44a5-86a4-88079a95f353/wpy_story_guanay-07898_16x9.jpg" alt="How Our Photographer Got Up Close to Peru’s ‘Billion-Dollar Birds’" style="max-width:100%;"/>]]></description>
+            <link>https://www.nationalgeographic.com/animals/article/cormorants-peru-wildlife-photography-morgan-heim</link>
+            <guid isPermaLink="true">https://www.nationalgeographic.com/animals/article/cormorants-peru-wildlife-photography-morgan-heim</guid>
+            <pubDate>Tue, 29 Dec 2026 19:38:37 GMT</pubDate>
+            <enclosure url="https://i.natgeofe.com/n/1eb313d3-88de-44a5-86a4-88079a95f353/wpy_story_guanay-07898_16x9.jpg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Reconstructing What the Parthenon's Athena Really Looked Like]]></title>
+            <description><![CDATA[<img src="https://i.natgeofe.com/n/435f68ab-df4f-4103-a1f0-c50972e97b06/Parthenon_3D_Reconstruction_diagonal_16x9.png" alt="Reconstructing What the Parthenon's Athena Really Looked Like" style="max-width:100%;"/>]]></description>
+            <link>https://www.nationalgeographic.com/history/article/athena-statue-in-the-parthenon</link>
+            <guid isPermaLink="true">https://www.nationalgeographic.com/history/article/athena-statue-in-the-parthenon</guid>
+            <pubDate>Tue, 29 Dec 2026 19:38:37 GMT</pubDate>
+            <enclosure url="https://i.natgeofe.com/n/435f68ab-df4f-4103-a1f0-c50972e97b06/Parthenon_3D_Reconstruction_diagonal_16x9.png" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Nigeria’s Flamboyant Funerals are Joyous—and Hotly Debated]]></title>
+            <description><![CDATA[<img src="https://i.natgeofe.com/n/9ca57a14-e79e-406b-aa78-0a766982a437/TJ_0726_Burial4NG-25_16x9.jpg" alt="Nigeria’s Flamboyant Funerals are Joyous—and Hotly Debated" style="max-width:100%;"/>]]></description>
+            <link>https://www.nationalgeographic.com/culture/article/nigeria-funeral-viewpoint</link>
+            <guid isPermaLink="true">https://www.nationalgeographic.com/culture/article/nigeria-funeral-viewpoint</guid>
+            <pubDate>Tue, 29 Dec 2026 19:38:37 GMT</pubDate>
+            <enclosure url="https://i.natgeofe.com/n/9ca57a14-e79e-406b-aa78-0a766982a437/TJ_0726_Burial4NG-25_16x9.jpg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[How Your Body Remembers Its Past Workouts]]></title>
+            <description><![CDATA[<img src="https://i.natgeofe.com/n/e7fe5385-cb6e-4ca2-a961-585b9d96c362/2C82216-2_16x9.jpg" alt="How Your Body Remembers Its Past Workouts" style="max-width:100%;"/>]]></description>
+            <link>https://www.nationalgeographic.com/health/article/how-long-does-muscle-memory-last</link>
+            <guid isPermaLink="true">https://www.nationalgeographic.com/health/article/how-long-does-muscle-memory-last</guid>
+            <pubDate>Tue, 29 Dec 2026 19:38:37 GMT</pubDate>
+            <enclosure url="https://i.natgeofe.com/n/e7fe5385-cb6e-4ca2-a961-585b9d96c362/2C82216-2_16x9.jpg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
