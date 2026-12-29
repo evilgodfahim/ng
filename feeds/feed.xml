@@ -9,33 +9,17 @@
             <link>https://www.nationalgeographic.com</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 28 Dec 2026 20:33:34 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 29 Dec 2026 11:57:04 GMT</lastBuildDate>
         <atom:link href="https://www.nationalgeographic.com/feed" rel="self" type="application/rss+xml"/>
-        <pubDate>Mon, 28 Dec 2026 20:33:34 GMT</pubDate>
+        <pubDate>Tue, 29 Dec 2026 11:57:04 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
-            <title><![CDATA[A Journey Through Middle-Earth: Where to Go Hiking in New Zealand]]></title>
-            <description><![CDATA[<img src="https://i.natgeofe.com/n/1213a9a6-c24b-48e6-8085-fe1a081e5d90/GettyImages-2160692638_16x9.jpg" alt="A Journey Through Middle-Earth: Where to Go Hiking in New Zealand" style="max-width:100%;"/>]]></description>
-            <link>https://www.nationalgeographic.com/travel/article/a-journey-through-middle-earth-where-to-go-hiking-in-new-zealand</link>
-            <guid isPermaLink="true">https://www.nationalgeographic.com/travel/article/a-journey-through-middle-earth-where-to-go-hiking-in-new-zealand</guid>
-            <pubDate>Mon, 28 Dec 2026 20:33:34 GMT</pubDate>
-            <enclosure url="https://i.natgeofe.com/n/1213a9a6-c24b-48e6-8085-fe1a081e5d90/GettyImages-2160692638_16x9.jpg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Will El Niño Wreck Winter Surfing on the Great Lakes?]]></title>
-            <description><![CDATA[<img src="https://i.natgeofe.com/n/6314526b-a452-4f62-8d19-bf54c274c410/Ella_BethPricePhotography_16x9.jpg" alt="Will El Niño Wreck Winter Surfing on the Great Lakes?" style="max-width:100%;"/>]]></description>
-            <link>https://www.nationalgeographic.com/environment/article/great-lakes-midwest-el-nino-surfing-winter</link>
-            <guid isPermaLink="true">https://www.nationalgeographic.com/environment/article/great-lakes-midwest-el-nino-surfing-winter</guid>
-            <pubDate>Mon, 28 Dec 2026 20:33:34 GMT</pubDate>
-            <enclosure url="https://i.natgeofe.com/n/6314526b-a452-4f62-8d19-bf54c274c410/Ella_BethPricePhotography_16x9.jpg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[This Spacecraft Died An Unsung Hero of Mars Exploration]]></title>
-            <description><![CDATA[<img src="https://i.natgeofe.com/n/d0603458-7d9f-4739-8f71-6b171b7b56f7/5256_8_Terra_Sirenum-full2copy_16x9.jpg" alt="This Spacecraft Died An Unsung Hero of Mars Exploration" style="max-width:100%;"/>]]></description>
-            <link>https://www.nationalgeographic.com/science/article/mars-odyssey-mission-end</link>
-            <guid isPermaLink="true">https://www.nationalgeographic.com/science/article/mars-odyssey-mission-end</guid>
-            <pubDate>Mon, 28 Dec 2026 20:33:34 GMT</pubDate>
-            <enclosure url="https://i.natgeofe.com/n/d0603458-7d9f-4739-8f71-6b171b7b56f7/5256_8_Terra_Sirenum-full2copy_16x9.jpg" length="0" type="image/jpeg"/>
+            <title><![CDATA[Scotland's Wool Tourism Is Finding a New Audience—Here's How]]></title>
+            <description><![CDATA[<img src="https://i.natgeofe.com/n/d1b33468-9867-42b6-a788-a906e28090a1/Microtrend-wool_16x9.jpg" alt="Scotland's Wool Tourism Is Finding a New Audience—Here's How" style="max-width:100%;"/>]]></description>
+            <link>https://www.nationalgeographic.com/travel/article/scotlands-wool-tourism-is-finding-a-new-audience</link>
+            <guid isPermaLink="true">https://www.nationalgeographic.com/travel/article/scotlands-wool-tourism-is-finding-a-new-audience</guid>
+            <pubDate>Tue, 29 Dec 2026 11:57:04 GMT</pubDate>
+            <enclosure url="https://i.natgeofe.com/n/d1b33468-9867-42b6-a788-a906e28090a1/Microtrend-wool_16x9.jpg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
