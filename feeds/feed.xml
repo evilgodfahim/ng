@@ -9,17 +9,33 @@
             <link>https://www.nationalgeographic.com</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 01 Jan 2027 01:07:38 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 01 Jan 2027 17:53:45 GMT</lastBuildDate>
         <atom:link href="https://www.nationalgeographic.com/feed" rel="self" type="application/rss+xml"/>
-        <pubDate>Fri, 01 Jan 2027 01:07:38 GMT</pubDate>
+        <pubDate>Fri, 01 Jan 2027 17:53:45 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
-            <title><![CDATA[Arizona’s Jaguar Comeback Continues]]></title>
-            <description><![CDATA[<img src="https://i.natgeofe.com/n/a0e624f3-b512-4848-9cc0-2270645c994f/20261221051620NoWMnourl_16x9.jpg" alt="Arizona’s Jaguar Comeback Continues" style="max-width:100%;"/>]]></description>
-            <link>https://www.nationalgeographic.com/animals/article/arizona-jaguar-seis-sighting</link>
-            <guid isPermaLink="true">https://www.nationalgeographic.com/animals/article/arizona-jaguar-seis-sighting</guid>
-            <pubDate>Fri, 01 Jan 2027 01:07:38 GMT</pubDate>
-            <enclosure url="https://i.natgeofe.com/n/a0e624f3-b512-4848-9cc0-2270645c994f/20261221051620NoWMnourl_16x9.jpg" length="0" type="image/jpeg"/>
+            <title><![CDATA[Learn a New Skill on These U.K. Trips–From Canoe-Building to Blacksmithing]]></title>
+            <description><![CDATA[<img src="https://i.natgeofe.com/n/cc874e75-d2da-4b5d-84d4-7144a84556a9/Report_ShelleyRichmond3_HR_16x9.jpg" alt="Learn a New Skill on These U.K. Trips–From Canoe-Building to Blacksmithing" style="max-width:100%;"/>]]></description>
+            <link>https://www.nationalgeographic.com/travel/article/learn-a-new-skill-on-these-uk-trips-from-canoe-building-to-blacksmithing</link>
+            <guid isPermaLink="true">https://www.nationalgeographic.com/travel/article/learn-a-new-skill-on-these-uk-trips-from-canoe-building-to-blacksmithing</guid>
+            <pubDate>Fri, 01 Jan 2027 17:53:45 GMT</pubDate>
+            <enclosure url="https://i.natgeofe.com/n/cc874e75-d2da-4b5d-84d4-7144a84556a9/Report_ShelleyRichmond3_HR_16x9.jpg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[How Your Body Benefits From Just a Few Days Without Alcohol]]></title>
+            <description><![CDATA[<img src="https://i.natgeofe.com/n/03062cba-e27e-4807-861d-856178f7faaf/2CBW756-2_16x9.jpg" alt="How Your Body Benefits From Just a Few Days Without Alcohol" style="max-width:100%;"/>]]></description>
+            <link>https://www.nationalgeographic.com/health/article/alcohol-temporary-abstinence-body-mind-health</link>
+            <guid isPermaLink="true">https://www.nationalgeographic.com/health/article/alcohol-temporary-abstinence-body-mind-health</guid>
+            <pubDate>Fri, 01 Jan 2027 17:53:45 GMT</pubDate>
+            <enclosure url="https://i.natgeofe.com/n/03062cba-e27e-4807-861d-856178f7faaf/2CBW756-2_16x9.jpg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Why You Should Resolve to Savor Ordinary Moments This Year]]></title>
+            <description><![CDATA[<img src="https://i.natgeofe.com/n/4ec07c78-c8a8-4567-a94b-91cec20f8e21/Niedz_Bite_Car_wasp_000464130024copy_16x9.jpg" alt="Why You Should Resolve to Savor Ordinary Moments This Year" style="max-width:100%;"/>]]></description>
+            <link>https://www.nationalgeographic.com/health/article/savoring-science-new-years-resolution-psychology</link>
+            <guid isPermaLink="true">https://www.nationalgeographic.com/health/article/savoring-science-new-years-resolution-psychology</guid>
+            <pubDate>Fri, 01 Jan 2027 17:53:45 GMT</pubDate>
+            <enclosure url="https://i.natgeofe.com/n/4ec07c78-c8a8-4567-a94b-91cec20f8e21/Niedz_Bite_Car_wasp_000464130024copy_16x9.jpg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
